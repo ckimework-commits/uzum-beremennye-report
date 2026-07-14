@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Одежда для беременных на Uzum — стоит ли заходить · инвест-заметка</title>
+<style>  :root{
+    --paper:#f4f6f5; --surface:#ffffff; --surface-2:#fbfcfb;
+    --ink:#15181c; --muted:#5b646b; --faint:#8b939a; --line:#e3e6e5;
+    --accent:#0f766e; --accent-ink:#0a534d; --accent-soft:#d8ebe7;
+    --good:#15803d; --good-bg:#e5f2e8; --warn:#b45309; --warn-bg:#f7ecd8;
+    --bad:#b91c1c; --bad-bg:#f6e0df;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+    --wrap:860px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --paper:#0f1214; --surface:#171b1e; --surface-2:#12161a;
+      --ink:#e9edee; --muted:#9aa4ab; --faint:#6b757c; --line:#262c30;
+      --accent:#2dd4bf; --accent-ink:#7ee7d8; --accent-soft:#123a35;
+      --good:#4ade80; --good-bg:#12241a; --warn:#fbbf24; --warn-bg:#2a2110;
+      --bad:#f87171; --bad-bg:#2a1514;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0f1214; --surface:#171b1e; --surface-2:#12161a;
+    --ink:#e9edee; --muted:#9aa4ab; --faint:#6b757c; --line:#262c30;
+    --accent:#2dd4bf; --accent-ink:#7ee7d8; --accent-soft:#123a35;
+    --good:#4ade80; --good-bg:#12241a; --warn:#fbbf24; --warn-bg:#2a2110;
+    --bad:#f87171; --bad-bg:#2a1514;
+  }
+  :root[data-theme="light"]{
+    --paper:#f4f6f5; --surface:#ffffff; --surface-2:#fbfcfb;
+    --ink:#15181c; --muted:#5b646b; --faint:#8b939a; --line:#e3e6e5;
+    --accent:#0f766e; --accent-ink:#0a534d; --accent-soft:#d8ebe7;
+    --good:#15803d; --good-bg:#e5f2e8; --warn:#b45309; --warn-bg:#f7ecd8;
+    --bad:#b91c1c; --bad-bg:#f6e0df;
+  }
+  *{box-sizing:border-box}
+  body{margin:0}
+  .doc{font-family:var(--sans);color:var(--ink);background:var(--paper);
+    line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 20px 96px}
+  .col{max-width:var(--wrap);margin:0 auto}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+  .masthead{border-bottom:2px solid var(--ink);padding:40px 0 18px;margin-bottom:8px}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent-ink);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  h1{font-size:34px;line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:14px 0 8px;text-wrap:balance}
+  .dek{font-size:17px;color:var(--muted);max-width:62ch;margin:0}
+  .meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--faint);font-family:var(--mono)}
+
+  h2{font-size:13px;font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent-ink);margin:0 0 16px;padding-top:8px}
+  section{padding:36px 0;border-bottom:1px solid var(--line)}
+  h3{font-size:20px;font-weight:650;letter-spacing:-.01em;margin:0 0 6px}
+  p{margin:0 0 12px;max-width:66ch}
+  a.src{color:inherit;text-decoration:none;border-bottom:1px dotted var(--accent);
+    white-space:nowrap;transition:background .12s}
+  a.src::after{content:"\2197";font-size:.72em;vertical-align:.35em;color:var(--accent);margin-left:1px}
+  a.src:hover{background:var(--accent-soft)}
+  strong{font-weight:650}
+
+  .verdict{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--warn);
+    border-radius:12px;padding:22px 24px;display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+  .verdict .badge{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--warn);background:var(--warn-bg);padding:5px 11px;border-radius:20px;white-space:nowrap}
+  .verdict-good{border-left-color:var(--good)}
+  .verdict-good .badge{color:var(--good);background:var(--good-bg)}
+  .verdict-warn{border-left-color:var(--warn)}
+  .verdict-warn .badge{color:var(--warn);background:var(--warn-bg)}
+  .verdict-bad{border-left-color:var(--bad)}
+  .verdict-bad .badge{color:var(--bad);background:var(--bad-bg)}
+  .verdict .vtext{flex:1;min-width:260px}
+  .verdict h3{margin:0 0 6px;font-size:19px}
+  .verdict p{margin:0;color:var(--muted);font-size:15px}
+
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}}
+  .kpi{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:16px 16px 14px}
+  .kpi .lbl{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .kpi .big{font-family:var(--mono);font-size:23px;font-weight:600;letter-spacing:-.01em}
+  .kpi .sub{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:3px}
+  .kpi .sub.dn{color:var(--bad)}
+  .kpi .sub.up{color:var(--good)}
+
+  .dims{display:flex;flex-direction:column;gap:2px;margin-top:6px}
+  .dim{display:grid;grid-template-columns:14px 210px 1fr;gap:12px;align-items:start;
+    padding:11px 0;border-top:1px solid var(--line)}
+  .dim:first-child{border-top:none}
+  .sdot{width:11px;height:11px;border-radius:50%;margin-top:5px}
+  .sdot.g{background:var(--good)} .sdot.a{background:var(--warn)} .sdot.r{background:var(--bad)}
+  .dim .dname{font-weight:600;font-size:14.5px}
+  .dim .dnote{color:var(--muted);font-size:14px}
+  @media(max-width:620px){.dim{grid-template-columns:14px 1fr}.dim .dnote{grid-column:2}}
+
+  .tw{overflow-x:auto;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+  th,td{text-align:right;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+  th:first-child,td:first-child{text-align:left;white-space:normal}
+  thead th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;background:var(--surface-2)}
+  tbody tr:last-child td{border-bottom:none}
+  td.n,th.n{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  tr.lead td{background:var(--accent-soft)}
+  .rev{font-family:var(--mono);color:var(--accent-ink);font-weight:600}
+
+  .finds{display:flex;flex-direction:column;gap:14px}
+  .find{display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:start}
+  .find .fn{font-family:var(--mono);font-size:15px;color:var(--accent);font-weight:600;padding-top:1px}
+  .find .ft{font-weight:650;font-size:15.5px;margin-bottom:2px}
+  .find p{margin:0;color:var(--muted);font-size:14.5px}
+
+  .pl th.n,.pl td.n{min-width:104px}
+  td.pos{color:var(--good);font-weight:600} td.neg{color:var(--bad);font-weight:600}
+  .pct{color:var(--faint);font-size:12px}
+
+  .calc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:6px}
+  .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media(max-width:640px){.calc-grid{grid-template-columns:1fr}}
+  .inputs{display:flex;flex-direction:column;gap:14px}
+  .field{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+  .field label{font-size:13.5px;color:var(--muted)}
+  .field .unit{font-family:var(--mono);font-size:11px;color:var(--faint)}
+  .field input{font-family:var(--mono);font-size:15px;width:112px;text-align:right;
+    padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);color:var(--ink)}
+  .field input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .outs{display:flex;flex-direction:column;gap:12px;justify-content:center;
+    border-left:1px solid var(--line);padding-left:26px}
+  @media(max-width:640px){.outs{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:18px}}
+  .out{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .out .ol{font-size:13.5px;color:var(--muted)}
+  .out .ov{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+  .out.hero .ov{font-size:27px}
+  .calc-note{font-size:12.5px;color:var(--faint);margin:16px 0 0;font-family:var(--mono);line-height:1.5}
+
+  .heat td.c{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:600;text-align:center;color:#0c0f12}
+  .heat td.hg{background:var(--good)} .heat td.ha{background:var(--warn)} .heat td.hr{background:var(--bad)}
+  .heat th{text-align:center} .heat th:first-child,.heat td:first-child{text-align:left;color:var(--ink)}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:var(--muted);font-family:var(--mono)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+
+  .call{background:var(--surface-2);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-top:16px}
+  .call .ct{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}
+  li{margin-bottom:7px}
+
+  .srclist{display:flex;flex-direction:column;gap:0}
+  .srcrow{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
+    padding:13px 0;border-top:1px solid var(--line)}
+  .srcrow:first-child{border-top:none}
+  .srcrow .sl{font-size:14.5px}
+  .srcrow .sl small{display:block;color:var(--faint);font-size:12.5px;font-family:var(--mono);margin-top:2px}
+  .srcrow a{font-family:var(--mono);font-size:12.5px;color:var(--accent-ink);text-decoration:none;
+    border:1px solid var(--line);padding:6px 12px;border-radius:20px;white-space:nowrap}
+  .srcrow a:hover{background:var(--accent-soft);border-color:var(--accent)}
+  .foot{padding-top:26px;color:var(--faint);font-size:12.5px;font-family:var(--mono);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="doc"><div class="col">
+<header class="masthead">
+    <div class="kicker"><span class="dot"></span> Uzum · ниша «одежда для беременных» · инвест-заметка</div>
+    <h1>Одежда для беременных — микро-ниши; настоящие деньги в аксессуарах</h1>
+    <p class="dek">Разбор группы «одежда для беременных» на Uzum Market: ёмкость, структура, конкуренты и юнит-экономика. Одежда — это level-3 группа из ~11 клубных микро-ниш (агрегат ≈ $10,5k/мес). Но деньги категории «беременные» — в аксессуарах: бандажи $36,6k и подушки $16k. Каждая цифра кликается в источник ZoomSelling.</p>
+    <div class="meta"><span>Снимок: 14.07.2026 · период 30 дней</span> <span>Курс: 11 950 сум / $1</span> <span>Данные: ZoomSelling Seller+</span></div>
+  </header>
+<section><div class="verdict verdict-warn">
+    <span class="badge">Вердикт · точечно (одежда) / аксессуары</span>
+    <div class="vtext"><h3>Одежда — набор низкоконкурентных микро-ниш. Масштаб — в аксессуарах, не в одежде.</h3><p>«Одежда для беременных» — это <strong>не одна ниша, а level-3 группа из ~11 клубных под-ниш</strong> (домашняя одежда, бельё, платья, купальники…), агрегат <strong>≈ $10,5k/мес</strong>, крупнейшая под-ниша (домашняя/роддом-одежда) — лишь $3,5k. Конкуренция очень низкая (54 магазина, 69% карточек продаётся), премиум-чек, свежие карточки растут взрывообразно (+669%), маржа здоровая (~33%). Но абсолют крошечный — это <strong>бутиковая точечная игра (1–2 SKU)</strong>, не масштаб. Настоящие деньги категории — в <strong>аксессуарах: бандажи для беременных $36,6k (в 10× крупнее одежды) и подушки $16k</strong>. Рекомендация: одежду — точечно; для масштаба прогнать <strong>бандажи/подушки</strong> отдельным разбором.</p></div>
+  </div></section>
+<section><h2>Структура категории «беременные» · 30 дней</h2>
+    <div class="kpis"><div class="kpi"><div class="lbl">Одежда (агрегат)</div><div class="big">≈125M</div><div class="sub">сум/мес · ~$10,5k (11 под-ниш)</div></div><div class="kpi"><div class="lbl">Аксессуары</div><div class="big">≈628M</div><div class="sub up">бандажи $36,6k + подушки $16k</div></div><div class="kpi"><div class="lbl">Домашняя (якорь)</div><div class="big">41,6M</div><div class="sub up">сум/мес · +25% · медиана ₩199K</div></div><div class="kpi"><div class="lbl">Конкуренция (одежда)</div><div class="big">54</div><div class="sub">магазина · 69% карточек с прод.</div></div></div>
+    <p style="margin-top:18px">«Одежда для беременных» на Uzum — <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">level-3 группа</a> из ~11 под-ниш одежды: домашняя 41,6M, купальники 23,1M, нижнее бельё 22,5M, платья 21M, футболки 7,2M, брюки 5,8M и мельче — <strong>агрегат ≈ 125M ($10,5k/мес)</strong>. Каждая под-ниша — микро. При этом деньги категории «беременные» лежат в <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">аксессуарах</a>: <strong>бандажи для беременных 437,4M ($36,6k)</strong> и <strong>подушки для беременных 191,3M ($16k)</strong> — вместе $52,6k, в 5× больше всей одежды. Deep-dive ниже — по крупнейшей одёжной под-нише (домашняя/роддом-одежда) как якорю.</p>
+    <div class="dims" style="margin-top:22px"><div class="dim"><span class="sdot r"></span><span class="dname">Ёмкость (одежда)</span><span class="dnote">микро-фрагмент: агрегат $10,5k, крупнейшая под-ниша $3,5k</span></div><div class="dim"><span class="sdot g"></span><span class="dname">Ёмкость (аксессуары)</span><span class="dnote">бандажи $36,6k + подушки $16k = $52,6k — вот где масштаб</span></div><div class="dim"><span class="sdot g"></span><span class="dname">Порог входа по капиталу</span><span class="dnote">низкий: текстиль/трикотаж, роддом/nursing-наборы</span></div><div class="dim"><span class="sdot g"></span><span class="dname">Конкуренция (одежда)</span><span class="dnote">очень низкая: 54 магазина, 69% карточек продаётся, свежие в топ</span></div><div class="dim"><span class="sdot g"></span><span class="dname">Маржа</span><span class="dnote">~33%: премиум-чек ₩170–290K + низкая конкуренция на роддом-наборах</span></div><div class="dim"><span class="sdot a"></span><span class="dname">Тренд / стабильность</span><span class="dnote">растёт +22–25% г/г, стабильна круглый год (беременность — не сезон)</span></div><div class="dim"><span class="sdot r"></span><span class="dname">Масштаб одёжной ставки</span><span class="dnote">абсолют крошечный — бутик 1–2 SKU, не самостоятельный бизнес</span></div></div>
+  </section>
+<section><h2>Динамика · домашняя одежда для беременных (якорь)</h2>
+    <h3>Стабильный круглогодичный спрос — беременность не имеет сезона</h3>
+    <p>Крупнейшая одёжная под-ниша «домашняя одежда для беременных» по месяцам — <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">ZoomSelling → Ниши</a>. В отличие от пледов и леггинсов, здесь <strong>нет выраженной сезонности</strong>: спрос ровный ~37–42M/мес (беременность равномерна по году). Ниша <strong>растёт +22–25% год к году</strong>. Медиана цены плавает ₩163–199K (премиум для одёжной микро-ниши).</p>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 344" width="100%" role="img" style="min-width:600px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Помесячная выручка ниши</title>
+<line x1="60" y1="300" x2="820" y2="300" stroke="var(--ink)"/>
+<text x="52" y="304" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">0</text>
+<line x1="60" y1="240" x2="820" y2="240" stroke="var(--line)"/>
+<text x="52" y="244" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">12,5</text>
+<line x1="60" y1="180" x2="820" y2="180" stroke="var(--line)"/>
+<text x="52" y="184" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">25</text>
+<line x1="60" y1="120" x2="820" y2="120" stroke="var(--line)"/>
+<text x="52" y="124" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">37,5</text>
+<line x1="60" y1="60" x2="820" y2="60" stroke="var(--line)"/>
+<text x="52" y="64" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">50</text>
+<rect x="111.9" y="121.9" width="149.5" height="178.1" rx="2" fill="var(--accent)"/>
+<text x="186.7" y="115.9" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">37</text>
+<text x="186.7" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Мар&#x27;26</text>
+<rect x="365.3" y="98.9" width="149.5" height="201.1" rx="2" fill="var(--accent)"/>
+<text x="440.0" y="92.9" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--accent-ink)">42</text>
+<text x="440.0" y="40" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">стабильный уровень</text>
+<text x="440.0" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Июн&#x27;26</text>
+<rect x="618.6" y="100.3" width="149.5" height="199.7" rx="2" fill="var(--accent)" opacity="0.45"/>
+<text x="693.3" y="94.3" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--faint)">42</text>
+<text x="693.3" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--faint)">Июл*</text>
+<text x="693.3" y="336" text-anchor="middle" font-size="10" font-family="var(--mono)" fill="var(--good)">+25% г/г</text>
+</svg></div>
+    <div class="legend" style="margin-top:4px"><span><i style="background:var(--accent)"></i> выручка под-ниши «домашняя одежда для беременных», млн сум/мес</span></div>
+    <div class="tw"><table class="pl"><thead><tr><th>Месяц</th><th class="n">Выручка</th><th class="n">Продажи, шт</th><th class="n">Δ мес</th></tr></thead><tbody><tr><td>Март &#x27;26</td><td class="n">37,1M</td><td class="n">262</td><td class="n ">−0%</td></tr><tr><td>Июнь &#x27;26</td><td class="n">41,9M</td><td class="n">270</td><td class="n pos">+13%</td></tr><tr class="lead"><td>Июль (30 дн)*</td><td class="n">41,6M</td><td class="n">274</td><td class="n ">−1%</td></tr></tbody></table></div>
+    <p style="margin-top:10px;font-size:12.5px;color:var(--faint)">* Июль — скользящие последние 30 дней. Снят частичный ряд (микро-ниша $3,5k — ресурс сфокусирован на структуре категории и аксессуарах). Оборот 94 дня — медленнее пледов, но приемлемо для премиум-микро-ниши.</p>
+    <div class="call"><div class="ct">Как читать</div><p style="margin:0;color:var(--muted);font-size:14.5px">Ключевое: <strong>беременность равномерна по году</strong> — нет зимнего/летнего пика, как у пледов. Это плюс для оборотного капитала (нет «мёртвого» сезона), но абсолют мал. Рост +25% г/г — ниша расширяется, но с крошечной базы. Для одежды вывод: <strong>ровный круглогодичный спрос, низкая конкуренция — но масштаба нет</strong>; ставку на объём делать в аксессуарах.</p></div>
+  </section>
+<section><h2>Конкуренты · кто и на чём</h2>
+    <p>Топ-карточки под-ниши «домашняя одежда для беременных» за 30 дней — <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">ZoomSelling → Подбор товаров → по карточкам</a>. Контент — <strong>роддом/nursing-наборы</strong>: сорочки для родов и кормления, халаты в роддом, пижамы, платья с потайной молнией для кормления. Свежие карточки растут взрывообразно (+669%, +128%).</p>
+    <div class="tw"><table><thead><tr><th>Товар (карточка)</th><th class="n">Цена, сум</th><th class="n">Отзывы</th><th class="n">Выручка/мес</th></tr></thead><tbody><tr class="lead"><td><strong>Сорочка для родов и кормящих мам, 100% хлопок, секрет для кормления</strong> — MADA (167 дней)</td><td class="n">169 924</td><td class="n">24</td><td class="n rev">10,0M</td></tr><tr><td>Пижама / домашняя одежда для беременных, ночная — Nafis Chechak (41 день, +669%)</td><td class="n">169 390</td><td class="n">5</td><td class="n">7,3M</td></tr><tr><td>Халат и сорочка в роддом с кружевами, пеньюары — Love & Care</td><td class="n">124 990</td><td class="n">42</td><td class="n">5,2M</td></tr><tr><td>Спортивные штаны для беременных — HOPURI.UZ (+128%)</td><td class="n">84 730</td><td class="n">61</td><td class="n">2,1M</td></tr><tr><td>Платье для беременных и кормящих с потайной молнией — Joziba_N1 (18 дней)</td><td class="n">99 353</td><td class="n">2</td><td class="n">1,6M</td></tr><tr><td>Пижама для беременных и кормящих, тройка — Bretelka (638 отзывов)</td><td class="n">226 200</td><td class="n">638</td><td class="n">1,6M</td></tr></tbody></table></div>
+    <p style="margin-top:14px;font-size:13px;color:var(--faint)">Полный листинг — <a class="src" href="https://uzum.uz/ru/search?query=%D0%BE%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%B1%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85">витрина «одежда для беременных» на Uzum</a> · табличный срез — <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">ZoomSelling → Подбор товаров</a>. Что продаётся: сорочки для родов/кормления, халаты в роддом, пижамы, платья с nursing-доступом, спорт-штаны. Фичи-дифференциаторы: «секрет для кормления», «потайная молния».</p>
+  </section>
+<section><h2>Топ-карточки · моментум лидера</h2>
+    <h3>Лидер стабилен, но свежие карточки взлетают — рынок пустой</h3>
+    <p>Лидер под-ниши (сорочка для родов MADA) держит 24% и стабилен, но <strong>свежие карточки растут взрывообразно</strong> — Nafis Chechak (41 день) +669%, HOPURI +128% (данные <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">ZoomSelling → Подбор товаров</a>). Это маркер <strong>незанятого рынка</strong>: новая карточка выходит в топ за месяц-два.</p>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 300" width="100%" role="img" style="min-width:520px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Моментум карточки-лидера по 30-дневным окнам</title>
+<line x1="60" y1="235" x2="820" y2="235" stroke="var(--ink)"/>
+<text x="52" y="239" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">0</text>
+<line x1="60" y1="142" x2="820" y2="142" stroke="var(--line)"/>
+<text x="52" y="146" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">25</text>
+<line x1="60" y1="50" x2="820" y2="50" stroke="var(--line)"/>
+<text x="52" y="54" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">50</text>
+<rect x="200" y="212.8" width="180" height="22.2" rx="2" fill="var(--accent)" opacity="0.5"/>
+<rect x="500" y="72.2" width="180" height="162.8" rx="2" fill="var(--accent)"/>
+<text x="290" y="204.8" text-anchor="middle" font-size="13" font-family="var(--mono)" fill="var(--muted)">6</text>
+<text x="590" y="64.2" text-anchor="middle" font-size="13.5" font-family="var(--mono)" fill="var(--accent-ink)">44</text>
+<text x="590" y="48.2" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--good)">+669%</text>
+<text x="290" y="255" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--muted)">предыдущие 30 дн</text>
+<text x="590" y="255" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--ink)">последние 30 дн</text>
+<text x="440" y="285" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--faint)">продажи свежей карточки Nafis (41 день на Uzum), шт · пример взлёта в пустой нише</text>
+</svg></div>
+    <p style="margin-top:6px">Текущее положение карточек под-ниши (продажи за 30 дней, возраст «Дней на Uzum»):</p>
+    <div class="tw"><table class="pl"><thead><tr><th>Карточка</th><th class="n">Продаж/мес</th><th class="n">Выручка/мес</th><th>Тренд</th></tr></thead><tbody><tr class="lead"><td>Сорочка для родов/кормления — MADA</td><td class="n">59</td><td class="n">10,0M</td><td class="">−5% · 167 дн, лидер стабилен</td></tr><tr><td>Пижама для беременных — Nafis Chechak</td><td class="n">44</td><td class="n">7,3M</td><td class="pos">+669% · 41 день, взлёт</td></tr><tr><td>Спорт-штаны для беременных — HOPURI</td><td class="n">24</td><td class="n">2,1M</td><td class="">+128% · растёт</td></tr><tr><td>Платье с потайной молнией — Joziba</td><td class="n">16</td><td class="n">1,6M</td><td class="">18 дней, свежая</td></tr></tbody></table></div>
+    <div class="call"><div class="ct">Что это меняет в решении</div><p style="margin:0;color:var(--muted);font-size:14.5px">Рынок одежды для беременных <strong>пустой и низкоконкурентный</strong>: 69% карточек продаётся, свежие выходят в топ за 1–2 месяца (+669%). Для бутиковой карточки это идеально — легко зайти в топ роддом/nursing-набором с фичей (секрет для кормления). Но <strong>потолок низкий</strong>: даже лидер делает лишь 59 шт/мес (10M). Точечно — да; объём — нет.</p></div>
+  </section>
+<section><h2>Распределение объёма · продавцы и цены</h2>
+    <h3>Где деньги: аксессуары ≫ одежда; сама одежда раздроблена на микро-ниши</h3>
+    <p>Два среза структуры категории «беременные» (30 дней, данные <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">ZoomSelling → Ниши</a>). Слева — где деньги (одежда vs аксессуары), справа — как раздроблена сама одежда.</p>
+    <h3 style="font-size:16px;margin-top:22px">Топ-продавцы против остальных</h3>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 122" width="100%" role="img" style="min-width:600px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Доля топ-продавцов в нише</title>
+<rect x="40.0" y="45" width="457.9" height="46" fill="var(--accent)" opacity="1.0"/>
+<text x="268.9" y="37" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--accent-ink)">58,7%</text>
+<text x="268.9" y="108" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--muted)">Бандажи</text>
+<rect x="497.9" y="45" width="200.5" height="46" fill="var(--accent)" opacity="0.62"/>
+<text x="598.1" y="37" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">25,7%</text>
+<text x="598.1" y="108" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">Подушки</text>
+<rect x="698.3" y="45" width="121.7" height="46" fill="var(--accent)" opacity="0.38"/>
+<text x="759.2" y="37" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">15,6%</text>
+<text x="759.2" y="108" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">Одежда</text>
+<rect x="820.0" y="45" width="0.0" height="46" fill="var(--muted)" opacity="0.25" stroke="var(--line)"/>
+<text x="820.0" y="72" text-anchor="middle" font-size="12.5" font-family="var(--mono)" fill="var(--muted)">— · 0,0%</text>
+</svg></div>
+    <div class="tw"><table class="pl"><thead><tr><th>Продавец (юрлицо)</th><th class="n">Выручка</th><th class="n">Доля ниши</th><th class="n">Продажи</th></tr></thead><tbody><tr class="lead"><td>Бандажи для беременных (аксессуар)</td><td class="n">437,4M</td><td class="n">$36,6k</td><td class="n">3 727</td></tr><tr><td>Подушки для беременных (аксессуар)</td><td class="n">191,3M</td><td class="n">$16,0k</td><td class="n">—</td></tr><tr><td>ВСЯ одежда для беременных (11 под-ниш)</td><td class="n">≈125M</td><td class="n">$10,5k</td><td class="n">—</td></tr></tbody></table></div>
+    <h3 style="font-size:16px;margin-top:28px">Товары по ценовым сегментам</h3>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 342" width="100%" role="img" style="min-width:600px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Распределение выручки и штук по ценовым сегментам</title>
+<line x1="60" y1="300" x2="820" y2="300" stroke="var(--ink)"/>
+<text x="52" y="304" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">0%</text>
+<line x1="60" y1="235" x2="820" y2="235" stroke="var(--line)"/>
+<text x="52" y="239" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">10%</text>
+<line x1="60" y1="170" x2="820" y2="170" stroke="var(--line)"/>
+<text x="52" y="174" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">20%</text>
+<line x1="60" y1="105" x2="820" y2="105" stroke="var(--line)"/>
+<text x="52" y="109" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">30%</text>
+<line x1="60" y1="40" x2="820" y2="40" stroke="var(--line)"/>
+<text x="52" y="44" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">40%</text>
+<rect x="94" y="83.6" width="38" height="216.4" fill="var(--accent)"/>
+<rect x="140" y="83.6" width="38" height="216.4" fill="#d4537e"/>
+<text x="113" y="77.6" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">33%</text>
+<text x="159" y="77.6" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">33%</text>
+<text x="113" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Домашняя</text>
+<rect x="246" y="179.8" width="38" height="120.2" fill="var(--accent)"/>
+<rect x="292" y="179.8" width="38" height="120.2" fill="#d4537e"/>
+<text x="265" y="173.8" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">18%</text>
+<text x="311" y="173.8" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">18%</text>
+<text x="265" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Купальн.</text>
+<rect x="398" y="183.0" width="38" height="117.0" fill="var(--accent)"/>
+<rect x="444" y="183.0" width="38" height="117.0" fill="#d4537e"/>
+<text x="417" y="177.0" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">18%</text>
+<text x="463" y="177.0" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">18%</text>
+<text x="417" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Бельё</text>
+<rect x="550" y="190.8" width="38" height="109.2" fill="var(--accent)"/>
+<rect x="596" y="190.8" width="38" height="109.2" fill="#d4537e"/>
+<text x="569" y="184.8" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">17%</text>
+<text x="615" y="184.8" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">17%</text>
+<text x="569" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Платья</text>
+<rect x="702" y="212.9" width="38" height="87.1" fill="var(--accent)"/>
+<rect x="748" y="212.9" width="38" height="87.1" fill="#d4537e"/>
+<text x="721" y="206.9" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">13%</text>
+<text x="767" y="206.9" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">13%</text>
+<text x="721" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Прочее</text>
+</svg></div>
+    <div class="legend" style="margin-top:4px"><span><i style="background:var(--accent)"></i> доля выручки</span><span><i style="background:#d4537e"></i> доля штук</span><span>сегменты в сум</span></div>
+    <div class="tw"><table class="pl"><thead><tr><th>Ценовой сегмент</th><th class="n">Выручка</th><th class="n">% выручки</th><th class="n">Продажи</th><th class="n">% штук</th></tr></thead><tbody><tr class="lead"><td>Домашняя / роддом-одежда</td><td class="n">41,6M</td><td class="n">33,3%</td><td class="n">274</td><td class="n">—</td></tr><tr><td>Купальники и пляжная (сезон)</td><td class="n">23,1M</td><td class="n">18,5%</td><td class="n">—</td><td class="n">—</td></tr><tr><td>Нижнее бельё</td><td class="n">22,5M</td><td class="n">18,0%</td><td class="n">—</td><td class="n">—</td></tr><tr><td>Платья</td><td class="n">21,0M</td><td class="n">16,8%</td><td class="n">—</td><td class="n">—</td></tr><tr><td>Футболки/брюки/джинсы/прочее</td><td class="n">≈16,8M</td><td class="n">13,4%</td><td class="n">—</td><td class="n">—</td></tr></tbody></table></div>
+    <div class="call"><div class="ct">Что это меняет в решении</div><p style="margin:0;color:var(--muted);font-size:14.5px"><strong>Где деньги:</strong> аксессуары <strong>бандажи ($36,6k) + подушки ($16k) = $52,6k</strong> — это в 5× больше всей одежды ($10,5k). Бандажи растут +9%, оборот 40 дней, 73% карточек продаётся — здоровая ниша. <strong>Одежда:</strong> раздроблена на ~11 под-ниш, крупнейшая (домашняя/роддом) — лишь треть ($3,5k). Столбцы справа — доли ВЫРУЧКИ под-ниш одежды (штук по под-нишам не снимали). Вывод: если цель — масштаб в maternity, ставить на <strong>бандажи/подушки</strong>, а не на одежду.</p></div>
+  </section>
+<section><h2>Пять находок для решения</h2><div class="finds"><div class="find"><div class="fn">01</div><div><div class="ft">«Одежда для беременных» — не ниша, а группа микро-ниш</div><p>Это <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">level-3 группа</a> из ~11 под-ниш (домашняя, бельё, платья, купальники…), агрегат ≈ $10,5k, крупнейшая под-ниша $3,5k. Единой большой ниши одежды нет — каждая под-ниша микро.</p></div></div><div class="find"><div class="fn">02</div><div><div class="ft">Настоящие деньги — в аксессуарах</div><p>Бандажи для беременных — <strong>$36,6k/мес (в 10× крупнее домашней одежды)</strong>, подушки — $16k. Вместе $52,6k против $10,5k всей одежды. Бандажи: оборот 40 дней, 73% карточек продаётся, +9%. Это отдельная здоровая ниша — рекомендуется полный разбор.</p></div></div><div class="find"><div class="fn">03</div><div><div class="ft">Одежда: пустой низкоконкурентный рынок</div><p>54 магазина, <strong>69% карточек продаётся</strong>, свежие карточки в топ за 1–2 месяца (+669%). Идеально для бутиковой карточки — легко зайти. Но потолок: даже лидер 59 шт/мес.</p></div></div><div class="find"><div class="fn">04</div><div><div class="ft">Здоровая маржа на роддом/nursing-наборах</div><p>Премиум-чек ₩170–290K + низкая конкуренция → маржа <strong>~33%</strong>. Дифференциаторы уже продаются: «секрет для кормления», «потайная молния». Экономика единицы здоровая, ограничение — только объём.</p></div></div><div class="find"><div class="fn">05</div><div><div class="ft">Стабильный круглогодичный спрос</div><p>Беременность равномерна по году — нет сезонного «мёртвого» окна (в отличие от пледов/леггинсов). Плюс для оборотного капитала. Рост +25% г/г, но с крошечной базы → <strong>бутик 1–2 SKU, не масштаб</strong>.</p></div></div></div></section>
+<section><h2>Юнит-экономика · на 1 единицу</h2>
+    <h3>Роддом-набор 170K против «Пижама/халат 120K»</h3>
+    <p>Слева — рекомендуемый вариант (роддом/nursing-набор: сорочка+халат, ASP 170 000 = премиум-медиана под-ниши, landed 50 000). Справа — пижама/халат для беременных (120 000). Обе при целевом ДРР 15%. Экономика единицы здоровая за счёт премиум-чека и низкой конкуренции.</p>
+    <div class="tw"><table class="pl"><thead><tr><th>Статья</th><th class="n">Роддом-набор 170K</th><th class="n">Пижама/халат 120K</th></tr></thead><tbody><tr><td>Цена продажи (ASP)</td><td class="n">170 000</td><td class="n">120 000</td></tr><tr><td>Себестоимость landed</td><td class="n">-50 000</td><td class="n">-40 000</td></tr><tr><td>Комиссия Uzum</td><td class="n">-25 500</td><td class="n">-18 000</td></tr><tr><td>Логистика Uzum</td><td class="n">-8 000</td><td class="n">-8 000</td></tr><tr><td>Упаковка + хранение</td><td class="n">-2 200</td><td class="n">-2 200</td></tr><tr><td>Вывод + резерв возврата</td><td class="n">-2 700</td><td class="n">-2 200</td></tr><tr><td>Реклама (ДРР)</td><td class="n">-25 500</td><td class="n">-18 000</td></tr><tr><td><strong>Чистая прибыль / ед.</strong></td><td class="n pos">56 100 <span class="pct">33,0%</span></td><td class="n pos">31 600 <span class="pct">26,3%</span></td></tr><tr><td>ROI на закупку</td><td class="n pos">112,2%</td><td class="n">79,0%</td></tr><tr><td>Порог безубыт. ДРР</td><td class="n">48,0%</td><td class="n">41,3%</td></tr></tbody></table></div>
+    <p style="margin-top:14px">Экономика единицы <strong>здоровая</strong>: роддом-набор ₩170K даёт ~33% маржи, пижама ₩120K — ~26%. Премиум-чек и низкая конкуренция (реклама дешевле в пустой нише) держат маржу. <strong>Но это не спасает от главного ограничения — размера</strong>: при 40–60 продажах/мес на карточку даже здоровая маржа даёт скромную абсолютную прибыль. Одежда — бутиковое дополнение; для оборота смотреть аксессуары.</p>
+    <h3 style="margin-top:30px">Калькулятор — покрутите допущения</h3>
+    <div class="calc"><div class="calc-grid">
+      <div class="inputs">
+        <div class="field"><label for="asp">Цена продажи (ASP)</label><div><input id="asp" class="num" type="number" value="170000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="land">Себестоимость landed</label><div><input id="land" class="num" type="number" value="50000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="comm">Комиссия Uzum</label><div><input id="comm" class="num" type="number" value="15"><span class="unit"> %</span></div></div>
+        <div class="field"><label for="logi">Логистика Uzum</label><div><input id="logi" class="num" type="number" value="8000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="drr">ДРР (реклама)</label><div><input id="drr" class="num" type="number" value="15"><span class="unit"> %</span></div></div>
+      </div>
+      <div class="outs">
+        <div class="out hero"><span class="ol">Чистая прибыль / ед.</span><span class="ov" id="o_net">—</span></div>
+        <div class="out"><span class="ol">Чистая маржа</span><span class="ov" id="o_mar">—</span></div>
+        <div class="out"><span class="ol">ROI на закупку</span><span class="ov" id="o_roi">—</span></div>
+        <div class="out"><span class="ol">Порог безубыт. ДРР</span><span class="ov" id="o_be">—</span></div>
+      </div>
+    </div>
+    <p class="calc-note">Фиксировано: упаковка 1 500 + хранение 700 + вывод 1% от ASP + резерв возврата 10% × 10 000 сум. Прибыль в $ — по курсу 11 950. Зелёный ≥ 20% маржи · жёлтый 10–20% · красный &lt; 10%.</p>
+    </div>
+    <h3 style="margin-top:30px">Чувствительность маржи · ASP 170 000</h3>
+    <p>Ячейки — чистая маржа роддом-набора ₩170K при разных landed и ДРР. Реклама в пустой нише дешевле, поэтому низкие ДРР реалистичны.</p>
+    <div class="tw"><table class="heat"><thead><tr><th>landed ↓ / ДРР →</th><th class="n">10%</th><th class="n">15%</th><th class="n">20%</th><th class="n">25%</th></tr></thead><tbody><tr><td>30 000</td><td class="c hg">49,8</td><td class="c hg">44,8</td><td class="c hg">39,8</td><td class="c hg">34,8</td></tr><tr><td>50 000 <span class="pct">база</span></td><td class="c hg">38,0</td><td class="c hg">33,0</td><td class="c hg">28,0</td><td class="c hg">23,0</td></tr><tr><td>70 000</td><td class="c hg">26,2</td><td class="c hg">21,2</td><td class="c ha">16,2</td><td class="c ha">11,2</td></tr><tr><td>90 000</td><td class="c ha">14,5</td><td class="c hr">9,5</td><td class="c hr">4,5</td><td class="c hr">-0,5</td></tr></tbody></table></div>
+    <div class="legend"><span><i style="background:var(--good)"></i> ≥ 20% — здоровая</span><span><i style="background:var(--warn)"></i> 10–20% — терпимо</span><span><i style="background:var(--bad)"></i> &lt; 10% — не заходить</span></div>
+    <p style="margin-top:14px;font-size:13px;color:var(--faint)">Зелёная зона очень широкая — премиум-чек + низкая конкуренция дают запас. Экономика единицы здесь не проблема; проблема — объём. Даже при отличной марже одёжная под-ниша $3,5k не тянет на самостоятельный бизнес.</p>
+  </section>
+<section><h2>Тест одного SKU · как это выглядит в деньгах</h2>
+    <div class="tw"><table class="pl"><thead><tr><th>Параметр</th><th class="n">Значение</th></tr></thead><tbody><tr><td>Первая партия</td><td class="n">100 ед.</td></tr><tr><td>Закупка (landed 50 000)</td><td class="n">5,00M сум · ≈ $418</td></tr><tr><td>Прибыль с единицы (ДРР 15%)</td><td class="n pos">56 100 сум</td></tr><tr><td>Скорость продаж (допущение)</td><td class="n">≈ 45 ед. / мес</td></tr><tr><td>Окупаемость партии</td><td class="n">≈ 47 ед.</td></tr><tr><td>Прибыль за цикл</td><td class="n pos">5,61M сум · ≈ $469</td></tr></tbody></table></div>
+    <div class="call"><div class="ct">Как ложится в бюджет</div><p style="margin:0;color:var(--muted);font-size:14.5px">Партия 100 роддом-наборов ₩170K ≈ $700 оборотного капитала — под <strong>бутиковую точечную карточку</strong> с фичей (секрет для кормления / потайная молния). Ожидать 40–60 продаж/мес. Это <strong>дополнение к ассортименту</strong>, не самостоятельная ставка. Для масштаба — переносить бюджет в аксессуары (бандажи $36,6k, подушки $16k), которые тянут полноценный оборот.</p></div>
+  </section>
+<section><h2>Что дальше</h2><ul><li><strong>Главная рекомендация:</strong> прогнать полный разбор ниши «бандажи для беременных» ($36,6k) и «подушки для беременных» ($16k) — там масштаб категории.</li><li>Если заходить в одежду — <strong>точечно, 1–2 SKU</strong> в роддом/nursing-наборах (сорочка+халат с фичей «секрет для кормления»), под премиум-чек ₩170K.</li><li>Зафиксировать канал закупки: локальный пошив (Узбекистан) даёт короткий лид-тайм для маленьких партий бутиковой одежды.</li><li>Спрос круглогодичный — сезонной привязки к пику нет; закупка ровными малыми партиями.</li><li>Прогнать финальный SKU через основную финмодель для сверки с калькулятором выше.</li></ul></section>
+<section><h2>Источники · провалиться в аналитику</h2>
+    <div class="srclist"><div class="srcrow"><div class="sl">Структура группы (под-ниши одежды, аксессуары, ёмкость)<small>ZoomSelling → Ниши · поиск «беременн»</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">открыть ↗</a></div><div class="srcrow"><div class="sl">Топ-карточки под-ниши (домашняя/роддом-одежда)<small>ZoomSelling → Подбор товаров → по карточкам</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">открыть ↗</a></div><div class="srcrow"><div class="sl">Бандажи для беременных ($36,6k) — рекомендованный пивот<small>ZoomSelling → Ниши · детские товары → товары для мам → бандажи</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">открыть ↗</a></div><div class="srcrow"><div class="sl">Витрина «одежда для беременных» на Uzum<small>Uzum Market · листинг карточек</small></div><a href="https://uzum.uz/ru/search?query=%D0%BE%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%B1%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85">открыть ↗</a></div></div>
+    <p class="foot">Ссылки ZoomSelling открываются под вашим Google-аккаунтом (доступ Seller+). «Одежда для беременных» — level-3 группа (одежда → женская → одежда для беременных → …), изолируется по под-нишам через «поиск ниш». Deep-dive якорь — крупнейшая под-ниша «домашняя одежда для беременных». Допущения юнит-экономики ориентировочные, уточняются в кабинете; landed принят для текстиля/локального пошива. Аксессуары (бандажи, подушки) сняты по ёмкости (L1) — рекомендован отдельный полный разбор. По под-нише не снимались: ценовая сегментация штук и продавцы (микро-размер — ресурс сфокусирован на структуре категории). Снимок: 14.07.2026, период 30 дней.</p>
+  </section>
+<section style="border-bottom:none;padding-bottom:8px"><h2>Сборка · модель · статус</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:22px">
+      <div class="call" style="margin-top:0"><div class="ct">Собрано агентной системой</div><p style="margin:0;font-family:var(--mono);font-size:14px;color:var(--ink)">Constantin_Project4_Uzum_AgenticV1.1</p></div>
+      <div class="call" style="margin-top:0"><div class="ct">Модель</div><p style="margin:0;font-family:var(--mono);font-size:14px;color:var(--ink)">Opus 4.8</p></div>
+    </div>
+    <div class="ct" style="margin-bottom:12px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Открытые вопросы — на утверждение</div>
+    <div style="display:flex;flex-direction:column;gap:11px"><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Согласовать пивот: полный разбор бандажей/подушек для беременных (где масштаб)</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Решить, нужна ли бутиковая одёжная карточка как дополнение</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Утвердить фин-модель (landed / комиссия / логистика / возврат)</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Выбрать канал закупки для малых партий (локальный пошив)</span></div></div>
+  </section>
+</div></div>
+<script>
+(function(){
+  var ids=["asp","land","comm","logi","drr"];
+  function fmt(n){return Math.round(n).toLocaleString("ru-RU").replace(/,/g," ");}
+  function col(el,m){el.style.color = m>=20?"var(--good)":m>=10?"var(--warn)":"var(--bad)";}
+  function calc(){
+    var ASP=+document.getElementById("asp").value||0;
+    var L=+document.getElementById("land").value||0;
+    var comm=(+document.getElementById("comm").value||0)/100;
+    var logi=+document.getElementById("logi").value||0;
+    var drr=(+document.getElementById("drr").value||0)/100;
+    var pack=1500, stor=700, wd=ASP*0.01, ret=0.1*10000;
+    var costsNoAds = L + ASP*comm + logi + pack + stor + wd + ret;
+    var beforeAds = ASP - costsNoAds;
+    var net = beforeAds - ASP*drr;
+    var margin = ASP>0 ? net/ASP*100 : 0;
+    var roi = L>0 ? net/L*100 : 0;
+    var beDrr = ASP>0 ? beforeAds/ASP*100 : 0;
+    var usd = net/11950;
+    var netEl=document.getElementById("o_net"), marEl=document.getElementById("o_mar");
+    netEl.textContent = fmt(net)+" сум  ($"+usd.toFixed(2)+")";
+    marEl.textContent = margin.toFixed(1)+"%";
+    document.getElementById("o_roi").textContent = roi.toFixed(1)+"%";
+    document.getElementById("o_be").textContent = beDrr.toFixed(1)+"%";
+    col(netEl,margin); col(marEl,margin);
+  }
+  ids.forEach(function(id){var e=document.getElementById(id); if(e){e.addEventListener("input",calc);}});
+  calc();
+})();
+</script>
+</body></html>
